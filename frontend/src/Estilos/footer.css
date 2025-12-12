@@ -1,0 +1,97 @@
+.footer { 
+  background: #0a0f24; 
+  color: #3db7ff; 
+  padding: 40px 20px 20px;
+  margin-top: 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* LOGO */
+.footer-logo {
+  text-align: left;
+}
+.footer-logo h3 {
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #d1c44b; 
+  
+}
+
+/* ENLACES */
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #c72cff; 
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #3db7ff; 
+}
+
+/* CONTACTO */
+.footer-contact p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #9cd400; 
+}
+
+/* REDES SOCIALES */
+.footer-social .social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.footer-social a {
+  color: #c72cff; 
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  color: #3db7ff; 
+  text-shadow: 0 0 8px #3db7ff;
+}
+
+/* COPYRIGHT */
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #3db7ff; 
+  padding-top: 15px;
+  font-size: 14px;
+  color: blue; 
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-logo,
+  .footer-links,
+  .footer-contact,
+  .footer-social {
+    text-align: center;
+  }
+}

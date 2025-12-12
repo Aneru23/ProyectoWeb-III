@@ -1,0 +1,134 @@
+/* Contenedor principal */
+.container {
+  background: #0a0f24; /* Azul oscuro */
+  min-height: 100vh;
+  padding: 2rem;
+  color: #3db7ff; /* Azul neón */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  border-radius:5%
+}
+
+/* Título principal */
+.container h2 {
+  color: #c72cff; /* Rosado/magenta */
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Formulario de nuevo comentario */
+form.card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid #3db7ff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  color: #d1c44b; /* Amarillo/oro */
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+
+form.card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  transform: translateY(-3px);
+}
+
+/* Inputs y textarea */
+.form-control {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid #3db7ff;
+  border-radius: 8px;
+  padding: 8px 12px;
+  color: #9cd400; /* Verde lima */
+}
+
+.form-control::placeholder {
+  color: #3db7ff;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #c72cff;
+  box-shadow: 0 0 5px #c72cff;
+}
+
+/* Botón enviar */
+form .btn {
+  background: linear-gradient(90deg, #3db7ff, #c72cff);
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+form .btn:hover {
+  background: linear-gradient(90deg, #c72cff, #3db7ff);
+  transform: scale(1.05);
+}
+
+/* Título de opiniones recientes */
+h3 {
+  color: #c72cff;
+  margin-bottom: 1rem;
+}
+
+/* Mensaje cuando no hay comentarios */
+.text-muted {
+  color: #d1c44b; /* Amarillo/oro */
+  font-style: italic;
+  text-align: center;
+}
+
+/* Tarjetas de comentarios */
+.card.mb-3 {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid #3db7ff;
+  border-radius: 12px;
+  padding: 1rem;
+  color: #d1c44b; /* Amarillo/oro */
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.card.mb-3:hover {
+  box-shadow: 0 8px 20px rgba(255, 26, 26, 0.5);
+  transform: translateY(-3px);
+}
+
+/* Nombre del comentarista */
+.card h5 {
+  color: #c72cff; /* Rosado/magenta */
+  margin-bottom: 0.3rem;
+}
+
+/* Texto del comentario */
+.card p {
+  color: #9cd400; /* Verde lima */
+  margin-top: 0.5rem;
+}
+
+/* Estrellas en formulario */
+.d-flex svg {
+  cursor: pointer;
+  transition: transform 0.2s, fill 0.2s;
+}
+
+.d-flex svg:hover {
+  transform: scale(1.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+
+  form.card,
+  .card.mb-3 {
+    padding: 1rem;
+  }
+
+  .form-control,
+  form .btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,89 @@
+/* ===== CONTENEDOR GENERAL ===== */
+.personal-container {
+  padding: 3rem 1rem;
+  background: #0a0f24;
+  color: #3db7ff;
+  text-align: center;
+}
+
+/* TÍTULO */
+.personal-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #d1c44b;
+  margin-bottom: 3rem;
+  text-shadow: 0 0 10px rgba(209,196,75,0.6);
+}
+
+/* ===== TARJETAS ===== */
+.personal-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+
+  background: rgba(255,255,255,0.05);
+  border: 1px solid #3db7ff;
+  border-radius: 14px;
+  padding: 1.5rem;
+  margin: 2rem auto;
+
+  width: 90%;
+  max-width: 900px;
+
+  box-shadow: 0 0 15px rgba(61,183,255,0.2);
+  transition: 0.3s;
+}
+
+.personal-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 20px rgba(199,44,255,0.4);
+}
+
+/* Imagen */
+.personal-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid #c72cff;
+  box-shadow: 0 0 15px rgba(199,44,255,0.5);
+}
+
+/* Info */
+.personal-info {
+  text-align: left;
+  color: #d1c44b;
+}
+
+.personal-info h3 {
+  color: #9cd400;
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.personal-info p {
+  margin: 3px 0;
+  font-size: 1.1rem;
+}
+
+/* ===== ALTERNAR LADOS ===== */
+.personal-card.left {
+  flex-direction: row;
+}
+
+.personal-card.right {
+  flex-direction: row-reverse;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .personal-card {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .personal-info {
+    text-align: center;
+  }
+}

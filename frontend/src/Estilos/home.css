@@ -1,0 +1,53 @@
+/* ===== HOME PAGE ===== */ 
+.home-container { 
+  width: 100%; 
+  min-height: 100vh; 
+  
+  /* Combinamos imagen y gradiente animado */ 
+  background: 
+  linear-gradient(135deg, rgba(10,15,36,0.7), rgba(26,7,58,0.7), rgba(10,15,36,0.7)),
+  url('../assets/Img/6.jpg') no-repeat center center; 
+  background-size: cover, cover; 
+  animation: backgroundMove 12s ease infinite; 
+  padding-top: 4rem; 
+  text-align: center;
+  color: #3db7ff; /* Azul neón por defecto */ 
+  display: flex; 
+  flex-direction: column; 
+  justify-content: center;
+  align-items: center; 
+} 
+
+@keyframes backgroundMove { 
+  0% {background-position: 0% 50%, center; } 
+  50% {background-position: 100% 50%, center; } 
+  100% {background-position: 0% 50%, center; } 
+} 
+            
+/* Título principal */
+.home-container h1 { 
+  font-size: 2.8rem; 
+  color: #d1c44b; /* Amarillo/oro */ 
+  text-shadow: 0 0 12px rgba(209,196,75,0.7); 
+  margin-bottom: 2rem; 
+} 
+  
+  /* Contenido extra opcional */ 
+  .home-content { 
+    width: 80%; 
+    margin: auto; 
+    color: #9cd400; /* Verde lima */
+    font-size: 1.2rem; 
+    text-shadow: 0 0 6px rgba(156,212,0,0.6); } 
+     
+  /* Responsive */
+  @media (max-width: 768px) { 
+  .home-container h1 { 
+   font-size: 2rem; 
+  } 
+  
+  .home-content { 
+   width: 90%; 
+   font-size: 1rem; 
+   } 
+}
